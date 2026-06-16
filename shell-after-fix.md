@@ -1,0 +1,10 @@
+- generic [active] [ref=e1] [box=0,0,1695,1506]:
+  - generic [ref=e3] [box=0,0,1695,1506]:
+    - banner [ref=e4] [box=0,0,1695,57]:
+      - generic [ref=e5] [box=68,0,1560,56]
+    - main [ref=e21] [box=68,57,1560,1449]:
+      - generic [ref=e22] [box=84,73,1528,1417]
+  - generic [box=0,0,0,0]:
+    - generic [box=0,0,0,0]:
+      - region "Notifications (F8)" [box=0,0,0,0]
+  - generic [ref=e458] [box=0,-20000,29,17]: "-0.33"

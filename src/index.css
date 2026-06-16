@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 96 32% 98%;
+    --foreground: 145 26% 12%;
+
+    --card: 60 43% 99%;
+    --card-foreground: 145 26% 12%;
+
+    --popover: 60 43% 99%;
+    --popover-foreground: 145 26% 12%;
+
+    --primary: 139 55% 28%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 91 28% 93%;
+    --secondary-foreground: 145 26% 12%;
+
+    --muted: 88 28% 94%;
+    --muted-foreground: 151 13% 40%;
+
+    --accent: 97 43% 88%;
+    --accent-foreground: 139 58% 18%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --success: 139 55% 32%;
+    --success-foreground: 0 0% 98%;
+
+    --warning: 29 48% 34%;
+    --warning-foreground: 0 0% 98%;
+
+    --border: 84 22% 84%;
+    --input: 84 22% 84%;
+    --ring: 139 55% 28%;
+    --earth: 28 43% 31%;
+    --earth-soft: 34 43% 91%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 8%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 8%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 142 64% 45%;
+    --primary-foreground: 222 47% 6%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 142 64% 38%;
+    --success-foreground: 0 0% 98%;
+    --warning: 32 95% 44%;
+    --warning-foreground: 0 0% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 142 64% 45%;
+    --earth: 30 44% 62%;
+    --earth-soft: 31 24% 18%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: hsl(var(--muted));
+  font-family: inherit;
+}
+
+/* ----------------------------------------------------------------------
+   Motion — entrance, stagger, hover, and skeleton shimmer.
+   All movement is gated behind prefers-reduced-motion: no-preference.
+---------------------------------------------------------------------- */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Cards / sections fade and rise; direct children cascade in sequence. */
+@media (prefers-reduced-motion: no-preference) {
+  .stagger > * {
+    animation: rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .stagger > *:nth-child(1) {
+    animation-delay: 0.04s;
+  }
+  .stagger > *:nth-child(2) {
+    animation-delay: 0.1s;
+  }
+  .stagger > *:nth-child(3) {
+    animation-delay: 0.16s;
+  }
+  .stagger > *:nth-child(4) {
+    animation-delay: 0.22s;
+  }
+  .stagger > *:nth-child(5) {
+    animation-delay: 0.28s;
+  }
+  .stagger > *:nth-child(6) {
+    animation-delay: 0.34s;
+  }
+  .stagger > *:nth-child(7) {
+    animation-delay: 0.4s;
+  }
+  .stagger > *:nth-child(8) {
+    animation-delay: 0.46s;
+  }
+  .stagger > *:nth-child(n + 9) {
+    animation-delay: 0.52s;
+  }
+
+  .lift {
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .lift:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* Hover elevation still applies without motion (shadow only). */
+.lift {
+  transition: box-shadow 0.18s ease;
+}
+.lift:hover {
+  box-shadow: 0 10px 26px -14px hsl(var(--foreground) / 0.3);
+}
+
+/* Sweeping shimmer for loading skeletons. */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: hsl(var(--muted));
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    hsl(var(--foreground) / 0.07),
+    transparent
+  );
+}
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton::after {
+    animation: shimmer 1.6s ease-in-out infinite;
+  }
+}

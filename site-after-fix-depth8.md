@@ -1,0 +1,116 @@
+- generic [active] [ref=e1] [box=0,0,1695,1506]:
+  - generic [ref=e3] [box=0,0,1695,1506]:
+    - banner [ref=e4] [box=0,0,1695,57]:
+      - generic [ref=e5] [box=68,0,1560,56]:
+        - link "POP Movement Agroforestry — Satellite MRV" [ref=e6] [cursor=pointer] [box=84,10,367,36]:
+          - /url: /
+          - img [ref=e8] [box=92,18,20,20]
+          - generic [ref=e11] [box=128,16,323,24]: POP Movement Agroforestry — Satellite MRV
+        - navigation [ref=e12] [box=760,0,175,56]:
+          - link "Overview" [ref=e13] [cursor=pointer] [box=760,0,71,56]:
+            - /url: /
+          - link "Draw area" [ref=e14] [cursor=pointer] [box=859,0,76,56]:
+            - /url: /draw
+        - generic [ref=e15] [box=1385,10,227,36]:
+          - generic [ref=e16] [box=1385,10,154,36]:
+            - img [ref=e17] [box=1398,20,16,16]
+            - text: Jan 2020-present
+          - link "Help" [ref=e19] [cursor=pointer] [box=1545,10,67,36]:
+            - /url: /#methodology
+            - img [box=1553,20,16,16]
+            - generic [ref=e20] [box=1577,20,27,16]: Help
+    - main [ref=e21] [box=68,57,1560,1449]:
+      - generic [ref=e22] [box=84,73,1528,1417]:
+        - generic [ref=e23] [box=84,73,1528,32]:
+          - link "Overview" [ref=e24] [cursor=pointer] [box=84,73,102,32]:
+            - /url: /
+            - img [box=92,81,16,16]
+            - text: Overview
+          - generic [ref=e25] [box=193,81,4,16]: /
+          - generic [ref=e26] [box=205,81,41,16]: Malawi
+          - generic [ref=e27] [box=254,81,4,16]: /
+          - generic [ref=e28] [box=266,81,43,16]: Mataka
+        - generic [ref=e29] [box=84,117,1528,353]:
+          - generic [ref=e30] [box=85,118,996,351]:
+            - heading "Mataka" [level=1] [ref=e31] [box=105,138,956,36]
+            - generic [ref=e32] [box=105,190,956,65]:
+              - generic [ref=e33] [box=105,191,319,63]:
+                - generic [ref=e34] [box=105,203,298,16]: Country
+                - generic [ref=e35] [box=105,223,298,19]: Malawi
+              - generic [ref=e36] [box=423,191,319,63]:
+                - generic [ref=e37] [box=443,203,278,16]: Region
+                - generic [ref=e38] [box=443,223,278,19]: Machinga District
+              - generic [ref=e39] [box=742,191,319,63]:
+                - generic [ref=e40] [box=762,203,279,16]: Coordinates
+                - generic [ref=e41] [box=762,223,279,19]: 15.046° S, 35.514° E
+            - generic [ref=e42] [box=105,255,956,141]:
+              - generic [ref=e43] [box=105,255,319,140]:
+                - generic [ref=e44] [box=105,267,298,16]: Approx. planting date
+                - generic [ref=e45] [box=105,287,298,19]: Aug 2023
+              - generic [ref=e46] [box=423,255,319,140]:
+                - generic [ref=e47] [box=443,267,278,16]: Buffer size
+                - generic [ref=e48] [box=443,287,278,19]: 500 m buffer
+              - generic [ref=e49] [box=742,255,319,140]:
+                - generic [ref=e50] [box=762,267,279,16]: Narrative description
+                - generic [ref=e51] [box=762,287,279,96]: Tree nursery establishment in Mataka village (Aug 2023). On-field farmer training in nursery establishment, soil mixing, and pot filling followed in Sep 2023.
+            - generic [ref=e52] [box=105,413,956,36]:
+              - img [ref=e53] [box=118,424,16,16]
+              - text: This site detail dashboard compares reported activity with independent satellite signals from 2020 onward.
+          - generic [ref=e55] [box=1081,118,530,351]:
+            - generic [ref=e56] [box=1082,118,529,62]:
+              - generic [ref=e57] [box=1098,130,129,37]:
+                - generic [ref=e58] [box=1098,130,129,16]: Site map
+                - generic [ref=e59] [box=1098,150,129,17]
+              - generic [ref=e63] [box=1522,140,73,17]:
+                - img [ref=e64] [box=1522,141,14,14]
+                - text: Aug 2023
+            - generic [ref=e67] [box=1083,181,527,236]:
+              - generic [box=1083,181,0,0]:
+                - generic [box=1083,181,0,0]
+              - generic [box=1083,181,527,0]:
+                - generic [ref=e70] [box=1093,191,34,64]
+                - generic [ref=e73] [box=1432,400,177,17]
+        - generic [ref=e80] [box=84,482,1528,1009]:
+          - tablist [ref=e81] [box=84,482,1528,50]:
+            - tab "1. Vegetation" [selected] [ref=e82] [cursor=pointer] [box=85,483,218,48]:
+              - img [ref=e83] [box=143,499,16,16]
+              - generic [ref=e86] [box=165,499,79,16]: 1. Vegetation
+            - tab "2. Biomass & Carbon" [ref=e87] [cursor=pointer] [box=303,483,218,48]:
+              - img [ref=e88] [box=338,499,16,16]
+              - generic [ref=e90] [box=360,499,125,16]: 2. Biomass & Carbon
+            - tab "3. Radar" [ref=e91] [cursor=pointer] [box=521,483,218,48]:
+              - img [ref=e92] [box=593,499,16,16]
+              - generic [ref=e98] [box=615,499,50,16]: 3. Radar
+            - tab "4. Air Quality" [ref=e99] [cursor=pointer] [box=739,483,218,48]:
+              - img [ref=e100] [box=796,499,16,16]
+              - generic [ref=e105] [box=818,499,79,16]: 4. Air Quality
+            - tab "5. Climate" [ref=e106] [cursor=pointer] [box=957,483,218,48]:
+              - img [ref=e107] [box=1023,499,16,16]
+              - generic [ref=e112] [box=1045,499,61,16]: 5. Climate
+            - tab "6. Land Context" [ref=e113] [cursor=pointer] [box=1175,483,218,48]:
+              - img [ref=e114] [box=1224,499,16,16]
+              - generic [ref=e118] [box=1246,499,95,16]: 6. Land Context
+            - tab "7. AI MRV" [ref=e119] [cursor=pointer] [box=1393,483,218,48]:
+              - img [ref=e120] [box=1462,499,16,16]
+              - generic [ref=e130] [box=1484,499,57,16]: 7. AI MRV
+          - tabpanel "1. Vegetation" [ref=e131] [box=84,548,1528,943]:
+            - generic [ref=e132] [box=84,548,1528,943]:
+              - generic [ref=e133] [box=84,548,1528,114]:
+                - generic [ref=e140] [box=85,549,368,92]
+                - generic [ref=e147] [box=471,549,368,92]
+                - generic [ref=e154] [box=857,549,368,112]
+                - generic [ref=e162] [box=1243,549,368,92]
+              - generic [ref=e168] [box=84,678,1528,402]:
+                - generic [ref=e169] [box=84,678,1192,402]
+                - generic [ref=e276] [box=1292,678,320,402]
+              - generic [ref=e358] [box=84,1096,1528,258]:
+                - generic [ref=e360] [box=109,1121,1478,20]: Phenology-adjusted kNDVI anomaly
+                - application [ref=e364] [box=109,1149,1478,180]
+              - generic [ref=e444] [box=84,1370,1528,121]:
+                - generic [ref=e445] [box=101,1387,1121,87]
+                - generic [ref=e452] [box=1237,1387,357,87]
+  - generic [box=0,0,0,0]:
+    - generic [box=0,0,0,0]:
+      - region "Notifications (F8)" [box=0,0,0,0]:
+        - list [box=1295,16,400,32]
+  - generic [ref=e458] [box=0,-20000,29,17]: "-0.33"

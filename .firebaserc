@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "farmview-1uako"
+  },
+  "targets": {
+    "farmview-1uako": {
+      "hosting": {
+        "pop-agro-forestry": [
+          "pop-agro-forestry"
+        ]
+      }
+    }
+  }
+}

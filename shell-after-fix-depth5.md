@@ -1,0 +1,37 @@
+- generic [active] [ref=e1] [box=0,0,1695,1506]:
+  - generic [ref=e3] [box=0,0,1695,1506]:
+    - banner [ref=e4] [box=0,0,1695,57]:
+      - generic [ref=e5] [box=68,0,1560,56]:
+        - link "POP Movement Agroforestry — Satellite MRV" [ref=e6] [cursor=pointer] [box=84,10,367,36]:
+          - /url: /
+          - img [ref=e8] [box=92,18,20,20]
+          - generic [ref=e11] [box=128,16,323,24]: POP Movement Agroforestry — Satellite MRV
+        - navigation [ref=e12] [box=760,0,175,56]:
+          - link "Overview" [ref=e13] [cursor=pointer] [box=760,0,71,56]:
+            - /url: /
+          - link "Draw area" [ref=e14] [cursor=pointer] [box=859,0,76,56]:
+            - /url: /draw
+        - generic [ref=e15] [box=1385,10,227,36]:
+          - generic [ref=e16] [box=1385,10,154,36]
+          - link "Help" [ref=e19] [cursor=pointer] [box=1545,10,67,36]:
+            - /url: /#methodology
+    - main [ref=e21] [box=68,57,1560,1449]:
+      - generic [ref=e22] [box=84,73,1528,1417]:
+        - generic [ref=e23] [box=84,73,1528,32]:
+          - link "Overview" [ref=e24] [cursor=pointer] [box=84,73,102,32]:
+            - /url: /
+          - generic [ref=e25] [box=193,81,4,16]: /
+          - generic [ref=e26] [box=205,81,41,16]: Malawi
+          - generic [ref=e27] [box=254,81,4,16]: /
+          - generic [ref=e28] [box=266,81,43,16]: Mataka
+        - generic [ref=e29] [box=84,117,1528,353]:
+          - generic [ref=e30] [box=85,118,996,351]
+          - generic [ref=e55] [box=1081,118,530,351]
+        - generic [ref=e80] [box=84,482,1528,1009]:
+          - tablist [ref=e81] [box=84,482,1528,50]
+          - tabpanel "1. Vegetation" [ref=e131] [box=84,548,1528,943]
+  - generic [box=0,0,0,0]:
+    - generic [box=0,0,0,0]:
+      - region "Notifications (F8)" [box=0,0,0,0]:
+        - list [box=1295,16,400,32]
+  - generic [ref=e458] [box=0,-20000,29,17]: "-0.33"

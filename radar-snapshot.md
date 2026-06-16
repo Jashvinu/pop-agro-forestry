@@ -1,0 +1,59 @@
+- generic [ref=e1] [box=0,0,1695,1296]:
+  - generic [ref=e3] [box=0,0,1695,1296]:
+    - banner [ref=e4] [box=0,0,1695,57]:
+      - generic [ref=e5] [box=68,0,1560,56]:
+        - link "POP Movement Agroforestry — Satellite MRV" [ref=e6] [cursor=pointer] [box=84,10,367,36]:
+          - /url: /
+          - img [ref=e8] [box=92,18,20,20]
+          - generic [ref=e11] [box=128,16,323,24]: POP Movement Agroforestry — Satellite MRV
+        - navigation [ref=e12] [box=760,0,175,56]:
+          - link "Overview" [ref=e13] [cursor=pointer] [box=760,0,71,56]:
+            - /url: /
+          - link "Draw area" [ref=e14] [cursor=pointer] [box=859,0,76,56]:
+            - /url: /draw
+        - generic [ref=e15] [box=1301,10,310,36]:
+          - generic [ref=e16] [box=1301,10,154,36]:
+            - img [ref=e17] [box=1314,20,16,16]
+            - text: Jan 2020-present
+          - button "Help" [ref=e19] [cursor=pointer] [box=1461,10,67,36]:
+            - img [box=1469,20,16,16]
+            - generic [ref=e20] [box=1493,20,27,16]: Help
+          - button "Profile" [ref=e21] [cursor=pointer] [box=1534,10,77,36]:
+            - img [box=1542,20,16,16]
+            - generic [ref=e22] [box=1566,20,37,16]: Profile
+    - main [ref=e23] [box=68,57,1560,1239]:
+      - generic [ref=e24] [box=84,73,1528,1207]:
+        - generic [ref=e25] [box=84,73,1528,32]:
+          - link "Overview" [ref=e26] [cursor=pointer] [box=84,73,102,32]:
+            - /url: /
+            - img [box=92,81,16,16]
+            - text: Overview
+          - generic [ref=e27] [box=193,81,4,16]: /
+          - generic [ref=e28] [box=205,81,41,16]: Malawi
+          - generic [ref=e29] [box=254,81,4,16]: /
+          - generic [ref=e30] [box=266,81,43,16]: Mataka
+        - generic [ref=e31] [box=84,117,1528,353]:
+          - generic [ref=e32] [box=85,118,996,351]:
+            - heading "Mataka" [level=1] [ref=e33] [box=105,138,956,36]
+            - generic [ref=e34] [box=105,190,956,65]
+            - generic [ref=e44] [box=105,255,956,141]
+            - generic [ref=e54] [box=105,413,956,36]
+          - generic [ref=e57] [box=1081,118,530,351]:
+            - generic [ref=e58] [box=1082,118,529,62]
+            - generic [ref=e69] [box=1083,181,527,236]
+        - generic [ref=e82] [box=84,482,1528,798]:
+          - tablist [ref=e83] [box=84,482,1528,50]:
+            - tab "1. Vegetation" [ref=e84] [cursor=pointer] [box=85,483,218,48]
+            - tab "2. Biomass & Carbon" [ref=e89] [cursor=pointer] [box=303,483,218,48]
+            - tab "3. Radar" [active] [selected] [ref=e93] [cursor=pointer] [box=521,483,218,48]
+            - tab "4. Air Quality" [ref=e101] [cursor=pointer] [box=739,483,218,48]
+            - tab "5. Climate" [ref=e108] [cursor=pointer] [box=957,483,218,48]
+            - tab "6. Land Context" [ref=e115] [cursor=pointer] [box=1175,483,218,48]
+            - tab "7. AI MRV" [ref=e121] [cursor=pointer] [box=1393,483,218,48]
+          - tabpanel "3. Radar" [ref=e141] [box=84,548,1528,732]:
+            - generic [ref=e142] [box=84,548,1528,732]
+  - generic [box=0,0,0,0]:
+    - generic [box=0,0,0,0]:
+      - region "Notifications (F8)" [box=0,0,0,0]:
+        - list [box=1295,16,400,32]
+  - generic [ref=e327] [box=0,-20000,19,17]: "-25"
